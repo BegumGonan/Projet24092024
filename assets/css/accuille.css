@@ -1,0 +1,119 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'hpFont';
+    src: url(../fonts/HARRYP.TTF);
+}
+
+@font-face {
+    font-family: 'hpFont2';
+    src: url(../fonts/MagicSchoolTwo-4n5D.ttf);
+}
+
+body{
+    background-image: url(../img/background.gif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    height: 100vh;
+    overflow: hidden;
+    cursor: url(../img/wand.png), auto;
+}
+
+.paper{
+    max-width: 100%;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    left: 200px;
+    top: 265px;
+    position: absolute;
+    z-index: -1;
+}
+
+.text-overlay{
+    position: absolute;
+    color: black;
+    font-family: 'hpFont';
+    font-size: 90px;
+}
+
+.paper1{
+    width: 100%;
+    height: auto;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    bottom: 250px;
+    z-index: 0;
+}
+
+.text-overlay1{
+    position: absolute;
+    color: black;
+    font-size: 33.5px;
+    z-index: 0;
+    justify-content: center;
+    align-items: center;
+    bottom: 37px;
+    transform: rotate(-1.2deg);
+    font-family: 'hpFont2';
+}
+
+.password{
+    text-align: center; margin-top: 50px;
+    z-index: 1;
+}
+
+#password-container {
+    text-align: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 1;
+    top: 90%;
+}
+
+input[type="password"] , input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    margin: 20px 0;
+    font-size: 16px;
+    border: 2px solid #1e1c1c;
+    border-radius: 5px;
+    background-color: antiquewhite;
+    padding-right: 40px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #c2bfa6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: url(../img/wand.png), auto;
+}
+
+button:hover {
+    background-color: #3f3e37;
+}
+
+#error-message {
+    color: red;
+    display: none;
+}
+
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 25%;
+    transform: translateY(-50%);
+    font-size: 18px;
+}

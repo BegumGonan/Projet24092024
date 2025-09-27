@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accuille</title>
+    <link rel="stylesheet" href="assets/css/accuille.css">
+    <script src="assets/script/script.js" defer> </script>
+</head>
+<body>
+    <div id="contenus" class="cont">
+
+        <div id="paper" class="paper">
+            <img src="assets/img/paper.png" alt="paper">
+            <div class="text-overlay">Harry Potter et les Recettes de Potions</div>
+        </div>
+        <div class="paper1">
+            <img src="assets/img/paper2.png" alt="paper2">
+            <div class="text-overlay1">Découvrez le secret des potions, sans tout faire exploser si possible!</div>
+
+        <div id="password-container">
+            <input type="password" id="passwordInput" placeholder="Mot de passe">
+            <span type="password" id="passwordInput" class="toggle-password" onclick="togglePasswordVisibility()">👁️</span>
+            <button onclick="checkPassword()">Entrez</button>
+            <p id="error-message">Veuillez ressayer</p>
+        </div>
+    </div>
+</body>
+</html>

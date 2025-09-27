@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'hpFont';
+    src: url(../fonts/HARRYP.TTF);
+}
+
+body{
+    background-color: black;
+    cursor: url(../img/wand.png), auto;
+    height: 100vh;
+    width: 186vh;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    color: white;
+    font-family: 'hpFont';
+    text-align: center;
+    font-size: 80px;
+}
+
+ul{
+    background-color: rgba(168, 164, 164, 0.863);
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 30px rgb(151, 151, 151);
+    width: 100%;
+    max-width: 400px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.wiggenweld, .draughtoflivingdeath{
+    color: white;
+    cursor: url(../img/wand.png), auto;
+}
